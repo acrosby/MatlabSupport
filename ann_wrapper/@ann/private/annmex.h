@@ -5,7 +5,6 @@
 
 
 #ifdef USE64BITS
-    #include <tmwtypes.h>
     typedef uint64_T pointer_t;
     #define mxPOINTER_CLASS mxUINT64_CLASS
 #else
